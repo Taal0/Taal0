@@ -12,7 +12,7 @@ Computer engineering student (AYBU, Ankara) and full-stack / mobile developer. I
 
 | Project | What it is | Stack |
 |---|---|---|
-| **FasonTakip** *(private, in production)* | Order tracking for textile workshops: mobile app + admin panel. Case study coming soon. | Flutter · Next.js · Supabase · Firebase |
+| [**FasonTakip**](https://github.com/Taal0/fasontakip-case-study) *(source private, in production)* | Order tracking for textile workshops: mobile app + admin panel. 35 users. Read the case study. | Flutter · Next.js · Supabase · Firebase |
 | [**FukiFlow**](https://github.com/Taal0/fukiflow-vision) | Manga lettering pipeline: bubble/panel detection, reading order, typesetting. Four repos: [vision](https://github.com/Taal0/fukiflow-vision), [app](https://github.com/Taal0/fukiflow-app), [ui](https://github.com/Taal0/fukiflow-ui), [train](https://github.com/Taal0/fukiflow-train). | Python · FastAPI · YOLO · React |
 | [**SHEN**](https://github.com/Taal0/SHEN) | macOS menu-bar shortcut engine: radial menu, per-app profiles, live-reloaded JSON config. | Swift |
 | [**Chibi**](https://github.com/Taal0/chibi) + [**personalLLM-api**](https://github.com/Taal0/personalLLM-api) | Native macOS desk pet that chats with a self-hosted local LLM. | Swift · FastAPI · Ollama |
