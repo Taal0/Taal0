@@ -21,4 +21,5 @@ Computer engineering student (AYBU, Ankara) and full-stack / mobile developer. I
 
 - 📍 Ankara, Turkey (UTC+3)
 - ✉️ [talat.developer00@gmail.com](mailto:talat.developer00@gmail.com)
+- 🌐 [Portfolio](https://talatozdemir.vercel.app)
 - 🔗 [LinkedIn](https://www.linkedin.com/in/talat-%C3%B6zdemir/)
